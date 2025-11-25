@@ -1,0 +1,26 @@
+{
+  "skills": [
+    {"name": "HTML & CSS", "level": "90%"},
+    {"name": "JavaScript", "level": "80%"},
+    {"name": "Python", "level": "70%"},
+    {"name": "Networking", "level": "60%"},
+    {"name": "Database Management", "level": "65%"}
+  ],
+  "hobbies": ["Gaming LoL", "Building PCs", "Cybersecurity Challenges", "Streaming Tech Tutorials"],
+  "projects": [
+    {
+      "title": "LoL Fan Site",
+      "description": "Created a responsive fan page showcasing champions and guides.",
+      "image": "https://static.wikia.nocookie.net/leagueoflegends/images/6/60/Teemo_OriginalSquare.png"
+    },
+    {
+      "title": "Home Network Setup",
+      "description": "Configured routers and firewalls for secure home network.",
+      "image": "https://images.unsplash.com/photo-1581091215368-45f182f7e1e7?crop=entropy&cs=tinysrgb&fit=max&w=400"
+    }
+  ],
+  "education": [
+    {"level": "High School", "details": "Focused on computer science and robotics clubs."},
+    {"level": "College", "details": "Currently pursuing IT and networking courses."}
+  ]
+}
